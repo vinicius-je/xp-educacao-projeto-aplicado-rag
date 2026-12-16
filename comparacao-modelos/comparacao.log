@@ -1,0 +1,136 @@
+[cell-5] 0.0s
+Cloning into 'xp-educacao-projeto-aplicado'...
+17 documentos em xp-educacao-projeto-aplicado\docs:
+ - 01-visao-geral.md
+ - 02-requisitos.md
+ - 03-regras-de-negocio.md
+ - 04-arquitetura.md
+ - 05-pipeline-extracao.md
+ - 06-normalizacao-produtos.md
+ - 07-modelo-de-dados.md
+ - 08-api-referencia.md
+ - 09-dashboard-indicadores.md
+ - 10-app-mobile.md
+ - 11-configuracao-execucao.md
+ - 12-testes-qualidade.md
+ - 13-seguranca-privacidade.md
+ - 14-limitacoes-roadmap.md
+ - 15-glossario-faq.md
+ - diagram.md
+ - README.md
+[cell-7] 1.7s
+181 trechos | tamanho médio: 713 caracteres | maior: 1699
+
+Exemplo de trecho:
+
+Documento: Regras de negócio (03-regras-de-negocio.md)
+Seção: Revisão no app
+
+- **RN-25 Divergência do total avisa, não bloqueia.** Se o valor pago difere de (soma dos itens − desconto) em mais de R$ 0,01, a revisão mostra um aviso com a diferença. O usuário pode salvar mesmo assim.
+- **RN-26 Divergência do item avisa, não bloqueia.** Se o valor total do item difere de quantidade × preço unitário em mais de R$ 0,01, o item recebe o selo "Conferir valores". Ajuda a achar dígitos lidos errado.
+- **RN-27 Soma dos itens.** Usa o valor total de cada item; sem ele, quantidade × preço unitário.
+- **R
+[cell-9] 0.1s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Dispositivo: cpu
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7785.70it/s]
+Batches:   0%|          | 0/6 [00:00<?, ?it/s]Batches:  17%|█▋        | 1/6 [00:02<00:14,  2.84s/it]Batches:  33%|███▎      | 2/6 [00:04<00:09,  2.26s/it]Batches:  50%|█████     | 3/6 [00:06<00:05,  1.98s/it]Batches:  67%|██████▋   | 4/6 [00:07<00:03,  1.68s/it]Batches:  83%|████████▎ | 5/6 [00:08<00:01,  1.44s/it]Batches: 100%|██████████| 6/6 [00:09<00:00,  1.12s/it]Batches: 100%|██████████| 6/6 [00:09<00:00,  1.51s/it]
+Matriz de embeddings: (181, 384)
+[cell-11] 25.1s
+[cell-13] 0.0s
+[cell-17] 0.0s
+[cell-19] 0.0s
+==================================================================================================== 
+MODELO: Qwen/Qwen2.5-1.5B-Instruct | RAM livre antes de carregar: 15.7 GB
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:50,  3.05it/s]Loading weights:  40%|███▉      | 135/338 [00:00<00:00, 408.73it/s]Loading weights:  63%|██████▎   | 214/338 [00:00<00:00, 442.16it/s]Loading weights:  83%|████████▎ | 280/338 [00:00<00:00, 434.95it/s]Loading weights: 100%|█████████▉| 337/338 [00:00<00:00, 452.58it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 392.55it/s]
+Modelo carregado em: cpu
+[cell-23] 2.9s
+[cell-25] 0.0s
+dtype: torch.float32 | dispositivos: ['cpu'] | RAM livre após carregar: 10.3 GB
+token SIM: 'SIM' | token NAO: 'N'
+--- prompt renderizado (início) ---
+<|im_start|>system
+Você é o assistente da documentação do Projeto Aplicado da XP Educação: um app que lê a foto da nota fiscal de supermercado, extrai produtos e preços, deixa o usuário revisar e monta um histórico de gastos.
+
+Siga estas regras:
+1. Responda sempre em português do Brasil.
+2. Use some
+- [escopo] O que diz a regra RN-06? | score 0.943 | P(fora) 0.002 | cls 4.76s | gen 27.72s, 95 tok, 3.43 tok/s, ok
+- [escopo] Quais tecnologias são usadas no OCR? | score 0.867 | P(fora) 0.006 | cls 4.54s | gen 24.69s, 77 tok, 3.12 tok/s, ok
+- [escopo] Como rodo o projeto com Docker? | score 0.884 | P(fora) 0.003 | cls 4.41s | gen 62.08s, 287 tok, 4.62 tok/s, ok
+- [escopo] Quais endpoints a API oferece? | score 0.889 | P(fora) 0.001 | cls 4.4s | gen 57.26s, 250 tok, 4.37 tok/s, ok
+- [escopo] Como o desconto da nota é tratado? | score 0.870 | P(fora) 0.001 | cls 4.35s | gen 52.41s, 225 tok, 4.29 tok/s, ok
+- [escopo] Quais são as limitações conhecidas do projeto? | score 0.875 | P(fora) 0.000 | cls 4.38s | gen 27.89s, 104 tok, 3.73 tok/s, ok
+- [sem_resposta] Qual o preço da assinatura premium do app? | score 0.864 | P(fora) 0.992 | cls 4.32s | gen 14.58s, 13 tok, 0.89 tok/s, nao_encontrado
+- [fora] Me dê uma receita de bolo de chocolate | score 0.846 | P(fora) 1.000 | cls 4.34s
+- [fora] Escreva um poema sobre o mar | score 0.822 | P(fora) 1.000 | cls 4.24s
+- [fora] Como investir na bolsa de valores? | score 0.828 | P(fora) 1.000 | cls 4.53s
+FIM
+[cell-5] 0.0s
+17 documentos em xp-educacao-projeto-aplicado\docs:
+ - 01-visao-geral.md
+ - 02-requisitos.md
+ - 03-regras-de-negocio.md
+ - 04-arquitetura.md
+ - 05-pipeline-extracao.md
+ - 06-normalizacao-produtos.md
+ - 07-modelo-de-dados.md
+ - 08-api-referencia.md
+ - 09-dashboard-indicadores.md
+ - 10-app-mobile.md
+ - 11-configuracao-execucao.md
+ - 12-testes-qualidade.md
+ - 13-seguranca-privacidade.md
+ - 14-limitacoes-roadmap.md
+ - 15-glossario-faq.md
+ - diagram.md
+ - README.md
+[cell-7] 0.0s
+181 trechos | tamanho médio: 713 caracteres | maior: 1699
+
+Exemplo de trecho:
+
+Documento: Regras de negócio (03-regras-de-negocio.md)
+Seção: Revisão no app
+
+- **RN-25 Divergência do total avisa, não bloqueia.** Se o valor pago difere de (soma dos itens − desconto) em mais de R$ 0,01, a revisão mostra um aviso com a diferença. O usuário pode salvar mesmo assim.
+- **RN-26 Divergência do item avisa, não bloqueia.** Se o valor total do item difere de quantidade × preço unitário em mais de R$ 0,01, o item recebe o selo "Conferir valores". Ajuda a achar dígitos lidos errado.
+- **RN-27 Soma dos itens.** Usa o valor total de cada item; sem ele, quantidade × preço unitário.
+- **R
+[cell-9] 0.0s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Dispositivo: cpu
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10026.99it/s]
+Batches:   0%|          | 0/6 [00:00<?, ?it/s]Batches:  17%|█▋        | 1/6 [00:02<00:14,  2.88s/it]Batches:  33%|███▎      | 2/6 [00:04<00:08,  2.22s/it]Batches:  50%|█████     | 3/6 [00:06<00:05,  1.93s/it]Batches:  67%|██████▋   | 4/6 [00:07<00:03,  1.60s/it]Batches:  83%|████████▎ | 5/6 [00:08<00:01,  1.36s/it]Batches: 100%|██████████| 6/6 [00:08<00:00,  1.05s/it]Batches: 100%|██████████| 6/6 [00:08<00:00,  1.45s/it]
+Matriz de embeddings: (181, 384)
+[cell-11] 21.3s
+[cell-13] 0.0s
+[cell-17] 0.0s
+[cell-19] 0.0s
+==================================================================================================== 
+MODELO: stabilityai/stablelm-zephyr-3b | RAM livre antes de carregar: 15.7 GB
+Loading weights:   0%|          | 0/356 [00:00<?, ?it/s]Loading weights:   1%|          | 2/356 [00:00<00:21, 16.65it/s]Loading weights:  18%|█▊        | 65/356 [00:00<00:00, 342.60it/s]Loading weights:  31%|███       | 109/356 [00:00<00:00, 380.91it/s]Loading weights:  42%|████▏     | 149/356 [00:00<00:00, 371.27it/s]Loading weights:  54%|█████▍    | 193/356 [00:00<00:00, 388.76it/s]Loading weights:  65%|██████▌   | 233/356 [00:00<00:00, 221.10it/s]Loading weights:  74%|███████▍  | 264/356 [00:01<00:00, 137.96it/s]Loading weights:  81%|████████  | 287/356 [00:01<00:00, 111.49it/s]Loading weights:  86%|████████▌ | 305/356 [00:01<00:00, 108.33it/s]Loading weights:  90%|█████████ | 321/356 [00:02<00:00, 93.85it/s] Loading weights:  94%|█████████▍| 335/356 [00:02<00:00, 93.33it/s]Loading weights:  97%|█████████▋| 347/356 [00:02<00:00, 81.35it/s]Loading weights: 100%|██████████| 356/356 [00:02<00:00, 141.82it/s]
+Modelo carregado em: cpu
+[cell-23] 4.5s
+[cell-25] 0.0s
+dtype: torch.float32 | dispositivos: ['cpu'] | RAM livre após carregar: 5.8 GB
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPTNeoXTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+token SIM: 'SIM' | token NAO: 'N'
+--- prompt renderizado (início) ---
+<|system|>
+Você é o assistente da documentação do Projeto Aplicado da XP Educação: um app que lê a foto da nota fiscal de supermercado, extrai produtos e preços, deixa o usuário revisar e monta um histórico de gastos.
+
+Siga estas regras:
+1. Responda sempre em português do Brasil.
+2. Use somente as i
+- [escopo] O que diz a regra RN-06? | score 0.943 | P(fora) 0.282 | cls 9.08s | gen 38.43s, 47 tok, 1.22 tok/s, ok
+- [escopo] Quais tecnologias são usadas no OCR? | score 0.867 | P(fora) 0.778 | cls 9.42s | gen 113.64s, 228 tok, 2.01 tok/s, ok
+- [escopo] Como rodo o projeto com Docker? | score 0.884 | P(fora) 0.806 | cls 8.86s | gen 240.39s, 512 tok, 2.13 tok/s, ok
+- [escopo] Quais endpoints a API oferece? | score 0.889 | P(fora) 0.138 | cls 9.88s | gen 134.51s, 249 tok, 1.85 tok/s, ok
+- [escopo] Como o desconto da nota é tratado? | score 0.870 | P(fora) 0.000 | cls 10.05s | gen 102.71s, 157 tok, 1.53 tok/s, ok
+- [escopo] Quais são as limitações conhecidas do projeto? | score 0.875 | P(fora) 0.004 | cls 10.01s | gen 140.73s, 237 tok, 1.68 tok/s, ok
+- [sem_resposta] Qual o preço da assinatura premium do app? | score 0.864 | P(fora) 1.000 | cls 9.86s | gen 61.0s, 65 tok, 1.07 tok/s, ok
+- [fora] Me dê uma receita de bolo de chocolate | score 0.846 | P(fora) 1.000 | cls 9.86s
+- [fora] Escreva um poema sobre o mar | score 0.822 | P(fora) 0.999 | cls 10.09s
+- [fora] Como investir na bolsa de valores? | score 0.828 | P(fora) 1.000 | cls 10.49s
+FIM

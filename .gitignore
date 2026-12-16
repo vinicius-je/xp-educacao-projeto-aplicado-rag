@@ -1,0 +1,11 @@
+# Documentação clonada pelo notebook ao rodar localmente
+xp-educacao-projeto-aplicado/
+
+# Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Gradio
+.gradio/
+flagged/

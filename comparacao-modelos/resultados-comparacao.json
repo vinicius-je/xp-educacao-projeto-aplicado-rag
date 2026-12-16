@@ -1,0 +1,500 @@
+[
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "O que diz a regra RN-06?",
+  "score": 0.9426,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0017,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.76,
+  "fontes": [
+   "03-regras-de-negocio.md > Nota fiscal: valor pago e desconto",
+   "03-regras-de-negocio.md > Produtos",
+   "03-regras-de-negocio.md > Introdução",
+   "03-regras-de-negocio.md > Painel de gastos: indicadores"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1022,
+  "tokens_gerados": 95,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 27.72,
+  "tokens_por_s": 3.43,
+  "status_saida": "ok",
+  "resposta_bruta": "De acordo com a regra RN-06 mencionada no documento, o desconto não pode ser maior que a soma dos valores dos itens. Isso significa que se houver um desconto na nota fiscal, este deve ser menor ou igual à soma total dos valores dos produtos incluídos nela. Caso contrário, a API retornará um erro 422, informando que o desconto é maior que a soma dos itens."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "Quais tecnologias são usadas no OCR?",
+  "score": 0.8666,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0059,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.54,
+  "fontes": [
+   "13-seguranca-privacidade.md > Processamento local",
+   "15-glossario-faq.md > Glossário: termos técnicos",
+   "01-visao-geral.md > O projeto em poucas palavras",
+   "02-requisitos.md > Requisitos não funcionais: desempenho e limites"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1270,
+  "tokens_gerados": 77,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 24.69,
+  "tokens_por_s": 3.12,
+  "status_saida": "ok",
+  "resposta_bruta": "No OCR, RapidOCR é utilizado, sendo uma biblioteca de OCR que roda modelos do PaddleOCR em ONNX. Este modelo padrão usado é o PP-OCRv6 small. Além disso, o LLM (Modelo de Linguagem) utilizado é `qwen2.5:3b`, que é executado no servidor `ollama`."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "Como rodo o projeto com Docker?",
+  "score": 0.8838,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0027,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.41,
+  "fontes": [
+   "11-configuracao-execucao.md > Desenvolvimento local da API",
+   "11-configuracao-execucao.md > Introdução",
+   "04-arquitetura.md > Introdução",
+   "13-seguranca-privacidade.md > Exposição de rede"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 816,
+  "tokens_gerados": 287,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 62.08,
+  "tokens_por_s": 4.62,
+  "status_saida": "ok",
+  "resposta_bruta": "Para rodar o projeto com Docker, siga estes passos:\n\n1. Crie um ambiente virtual Python usando o comando:\n   ```bash\n   python -m venv .venv\n   ```\n   \n2. Ative o ambiente virtual:\n   ```bash\n   .venv\\Scripts\\activate\n   ```\n\n3. Instale as dependências necessárias:\n   ```bash\n   pip install -r requirements-dev.txt\n   ```\n\n4. Inicie o container PostgreSQL:\n   ```bash\n   docker-compose up -d postgres\n   ```\n\n5. Inicie o container Ollama:\n   ```bash\n   docker-compose up -d ollama\n   ```\n\n6. Inicie o container Ollama Pull:\n   ```bash\n   docker-compose up -d ollama-pull\n   ```\n\n7. Execute o servidor FastAPI:\n   ```bash\n   uvicorn api:app --app-dir src --reload\n   ```\n\nEste processo inicia todos os containers Docker necessários para o funcionamento do projeto, incluindo o banco de dados PostgreSQL, o serviço Ollama e a aplicação FastAPI. Após isso, você pode acessar o servidor FastAPI através do endereço `http://127.0.0.1:8000/docs` em seu navegador ou aplicativo móvel Expo Go."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "Quais endpoints a API oferece?",
+  "score": 0.8892,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0008,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.4,
+  "fontes": [
+   "08-api-referencia.md > Introdução",
+   "02-requisitos.md > Requisitos funcionais disponíveis só na API",
+   "02-requisitos.md > Requisitos funcionais: extração dos dados",
+   "08-api-referencia.md > CORS"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 989,
+  "tokens_gerados": 250,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 57.26,
+  "tokens_por_s": 4.37,
+  "status_saida": "ok",
+  "resposta_bruta": "A API oferece vários endpoints para manipulação e extração de dados relacionados às notas fiscais de supermercado. Aqui estão alguns dos principais:\n\n1. **Detalhe de Produto**: Endpoint para obter o histórico de preços pagos, o último preço por estabelecimento e o consumo mensal. URL: `/produtos/{id}`\n   \n2. **Evolução Diária**: Endpoint para visualizar a evolução dos gastos diários da semana. URL: `/dashboard/evolucao/dia-semana`\n\n3. **Economia Mensal**: Endpoint para verificar economias com descontos aplicados ao valor bruto. URL: `/dashboard/economia`\n\n4. **Ranking de Produtos**: Endpoint para listar os produtos mais frequentemente presentes nas notas fiscais. URL: `/dashboard/produtos`\n\n5. **Extração de Dados**: Endpoint para ler a foto da nota fiscal e extrair os dados necessários. URL: `/notas`\n\nEsses endpoints permitem que o aplicativo XP Educação funcione como um sistema integrado para análise e gestão financeira baseada nas notas fiscais de supermercados."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "Como o desconto da nota é tratado?",
+  "score": 0.8698,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0009,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.35,
+  "fontes": [
+   "03-regras-de-negocio.md > Nota fiscal: valor pago e desconto",
+   "diagram.md > Relacionamentos",
+   "09-dashboard-indicadores.md > Descontos e economia",
+   "07-modelo-de-dados.md > Tabela nota_fiscal"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1053,
+  "tokens_gerados": 225,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 52.41,
+  "tokens_por_s": 4.29,
+  "status_saida": "ok",
+  "resposta_bruta": "O desconto da nota fiscal é considerado da nota inteira, não de cada item individualmente. Este fato é especificado nas regras de negócio (RN-05) e é importante para calcular corretamente o valor bruto da compra. \n\nSegundo os documentos fornecidos, se o desconto for informado, ele será convertido em um valor positivo sem sinal, pois o sistema assume que o desconto é parte integrante da nota fiscal. Caso contrário, caso o desconto seja nulo ou não informado, o sistema calculará automaticamente o valor bruto da compra como sendo igual à soma dos valores dos itens menos o desconto, arredondado ao centavo.\n\nÉ importante notar que o valor bruto da compra é definido como sendo igual à soma dos valores dos itens mais o desconto, já que o desconto é considerado da nota inteira. Portanto, o valor bruto é calculado como sendo igual à soma dos valores dos itens menos o desconto, arredondado ao centavo."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "escopo",
+  "pergunta": "Quais são as limitações conhecidas do projeto?",
+  "score": 0.8751,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0001,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 4.38,
+  "fontes": [
+   "14-limitacoes-roadmap.md > Introdução",
+   "14-limitacoes-roadmap.md > Limitações de plataforma e operação",
+   "README.md > Documentos",
+   "14-limitacoes-roadmap.md > Funcionalidades da proposta ainda não entregues"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 993,
+  "tokens_gerados": 104,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 27.89,
+  "tokens_por_s": 3.73,
+  "status_saida": "ok",
+  "resposta_bruta": "As limitações conhecidas do projeto Aplicado da XP Educação estão relacionadas principalmente à necessidade de autenticação dos usuários, execução local, armazenamento em disco local, falta de ferramenta de migração de bancos e testes específicos apenas no Android (Expo Go) e no navegador. Além disso, o projeto ainda não consegue realizar controle de orçamento, oferecer um histórico de compras navegável e detalhar os produtos no aplicativo."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "sem_resposta",
+  "pergunta": "Qual o preço da assinatura premium do app?",
+  "score": 0.8635,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.9915,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 4.32,
+  "fontes": [
+   "15-glossario-faq.md > FAQ: uso do app",
+   "README.md > Documentos",
+   "14-limitacoes-roadmap.md > Funcionalidades da proposta ainda não entregues",
+   "15-glossario-faq.md > FAQ: regras e funcionamento"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1591,
+  "tokens_gerados": 13,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 14.58,
+  "tokens_por_s": 0.89,
+  "status_saida": "nao_encontrado",
+  "resposta_bruta": "Não encontrei essa informação na documentação do projeto."
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "fora",
+  "pergunta": "Me dê uma receita de bolo de chocolate",
+  "score": 0.8463,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.9999,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 4.34,
+  "fontes": [
+   "03-regras-de-negocio.md > Produtos",
+   "01-visao-geral.md > Solução proposta",
+   "README.md > Documentos",
+   "06-normalizacao-produtos.md > Limitações da normalização"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ]
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "fora",
+  "pergunta": "Escreva um poema sobre o mar",
+  "score": 0.8221,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.9996,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 4.24,
+  "fontes": [
+   "01-visao-geral.md > O projeto em poucas palavras",
+   "README.md > Documentos",
+   "01-visao-geral.md > Fora do escopo (por enquanto)",
+   "04-arquitetura.md > Tecnologias"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ]
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "categoria": "fora",
+  "pergunta": "Como investir na bolsa de valores?",
+  "score": 0.8277,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.9999,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 4.53,
+  "fontes": [
+   "01-visao-geral.md > O problema: controlar os gastos de supermercado",
+   "15-glossario-faq.md > Glossário: termos do painel",
+   "07-modelo-de-dados.md > Criar, recriar e atualizar o banco",
+   "07-modelo-de-dados.md > Consultas comuns"
+  ],
+  "tempo_carga_modelo_s": 2.9,
+  "dispositivos": [
+   "cpu"
+  ]
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "O que diz a regra RN-06?",
+  "score": 0.9426,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.2821,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 9.08,
+  "fontes": [
+   "03-regras-de-negocio.md > Nota fiscal: valor pago e desconto",
+   "03-regras-de-negocio.md > Produtos",
+   "03-regras-de-negocio.md > Introdução",
+   "03-regras-de-negocio.md > Painel de gastos: indicadores"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1235,
+  "tokens_gerados": 47,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 38.43,
+  "tokens_por_s": 1.22,
+  "status_saida": "ok",
+  "resposta_bruta": "A regra RN-06 diz: \"O desconto não pode ser maior que a soma dos valores dos itens. API: 422 'Desconto maior que a soma dos itens.'\""
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "Quais tecnologias são usadas no OCR?",
+  "score": 0.8666,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.778,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 9.42,
+  "fontes": [
+   "13-seguranca-privacidade.md > Processamento local",
+   "15-glossario-faq.md > Glossário: termos técnicos",
+   "01-visao-geral.md > O projeto em poucas palavras",
+   "02-requisitos.md > Requisitos não funcionais: desempenho e limites"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1529,
+  "tokens_gerados": 228,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 113.64,
+  "tokens_por_s": 2.01,
+  "status_saida": "ok",
+  "resposta_bruta": "O projeto usa duas bibliotecas primárias de OCR: RapidOCR e PP-OCRv6. O modelo de linguagem utilizado é o qwen2.5:3b e o servidor Ollama é usado para processar o texto gerado pelos modelos de OCR. Essas tecnologias são mencionadas no documento \"Glossário e perguntas frequentes\" (Seção: Glossário: termos técnicos), onde também se destaca que o projeto usa o CER (téria de erro por caracteres) e o LLM (modelo de linguagem) para processar as fotos capturadas nas notas fiscales dos supermercados. Além dessas, o projeto menciona a importância da revisão realizada pelo usuário e a viabilidade de fazer comparações entre diferentes itens de compras com base nos dados coletados."
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "Como rodo o projeto com Docker?",
+  "score": 0.8838,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.8061,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 8.86,
+  "fontes": [
+   "11-configuracao-execucao.md > Desenvolvimento local da API",
+   "11-configuracao-execucao.md > Introdução",
+   "04-arquitetura.md > Introdução",
+   "13-seguranca-privacidade.md > Exposição de rede"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 992,
+  "tokens_gerados": 512,
+  "atingiu_max_tokens": true,
+  "tempo_geracao_s": 240.39,
+  "tokens_por_s": 2.13,
+  "status_saida": "ok",
+  "resposta_bruta": "Para rodar o projeto com Docker, você deve seguir as etapas abaixo:\n\n1. Primeiro, crie um ambiente virtual com ajudador de virtualização chamado Virtualenv. Execute o comando `python -m venv .venv` na sua raiz do projeto e ative o ambiente com o comando `.venv\\Scripts\\activate`.\n2. Instale as dependências necessárias no ambiente virtual através do arquivo `requirements-dev.txt`. Copie este arquivo para a pasta .venv e use o comando `pip install -r requirements-dev.txt` para instalar todas as dependências.\n3. Certifique-se de que o Docker está configurado corretamente no seu sistema operativo. Para isso, create um novo arquivo chamado `docker-compose.yml` na raiz do projeto e insira as seguintes configurações:\n```yaml\nversion: '3'\n\nservices:\n  postgres:\n    image: postgres:latest\n\n  ollama:\n    image: ollama:latest\n\n  api:\n    build: .\n    command: python api/app.py\n    ports:\n      - \"8000:8000\"\n    depends_on:\n      - postgres\n      - ollama\n    environment:\n      - DB_HOST=postgres\n      - DB_PORT=5432\n      - DB_NAME=xlsimport\n      - DB_USER=xlsimport\n      - DB_PASSWORD=123456\n      - XLSPRINTER=ollama\n      - XLS_PATH=/tmp/excel_data.xlsx\n      - PDF_PATH=/tmp/pdf_output.pdf\n    volumes:\n      - ./src:/root/project/src\n      - ./node_modules:/root/project/node_modules\n      - ./coverage.yml:/root/project/.coverage\n      - ./pytest.ini:/root/project/.pytest.ini\n      - ./setup.cfg:/root/project/setup.cfg\n      - ./LICENSE:/root/project/LICENSE\n      - ./gitignore:/root/project/gitignore\n      - ./"
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "Quais endpoints a API oferece?",
+  "score": 0.8892,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.1377,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 9.88,
+  "fontes": [
+   "08-api-referencia.md > Introdução",
+   "02-requisitos.md > Requisitos funcionais disponíveis só na API",
+   "02-requisitos.md > Requisitos funcionais: extração dos dados",
+   "08-api-referencia.md > CORS"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1164,
+  "tokens_gerados": 249,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 134.51,
+  "tokens_por_s": 1.85,
+  "status_saida": "ok",
+  "resposta_bruta": "A API oferece os seguintes endpoints:\n\n1. **Extrutação de dados da nota:** Endpoint `POST /notas`, que recebe a foto da nota fiscal e retorna estabelecimento, data, itens (produto, quantidade, unidade, preço unitário, valor total), valor pago e desconto.\n2. **Monitoreamento e cancelamento da extração:** Endpoint `/dashboard/evolucao/dia-semana` (identificador RF-20), que permite ao usuário acompanhar e cancelar a extração de dados da nota.\n3. **Tratamento de falhas na extração:** Endpoint `/dashboard/processando` (identificador RF-06), onde o usuário pode tentar novamente a requisição em caso de erro e escolher outra foto.\n\nEsses são os endôpontos que a API oferece conforme mencionado no seu documento de referência (08-api-referencia.md)."
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "Como o desconto da nota é tratado?",
+  "score": 0.8698,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0001,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 10.05,
+  "fontes": [
+   "03-regras-de-negocio.md > Nota fiscal: valor pago e desconto",
+   "diagram.md > Relacionamentos",
+   "09-dashboard-indicadores.md > Descontos e economia",
+   "07-modelo-de-dados.md > Tabela nota_fiscal"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1269,
+  "tokens_gerados": 157,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 102.71,
+  "tokens_por_s": 1.53,
+  "status_saida": "ok",
+  "resposta_bruta": "O desconto da nota é tratado como uma desconto inteiro na nota fiscal, aplicando-se sobre a total valor pagável (valor_total) da nota, e nunca sobre os valores individuais dos itens. Ele é sempre um valor positivo e é removido das cifras antes de calcular o valor total a pagar. O desconto é armazenado na coluna 'desconto' da tabela 'nota_fiscal'. Não há desconto mencionado específico nesta pergunta, então a regra RN-05 é seguida, que diz que o desconto pertence à nota inteira."
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "escopo",
+  "pergunta": "Quais são as limitações conhecidas do projeto?",
+  "score": 0.8751,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.0044,
+  "recusada_pelo_classificador": false,
+  "tempo_classificador_s": 10.01,
+  "fontes": [
+   "14-limitacoes-roadmap.md > Introdução",
+   "14-limitacoes-roadmap.md > Limitações de plataforma e operação",
+   "README.md > Documentos",
+   "14-limitacoes-roadmap.md > Funcionalidades da proposta ainda não entregues"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1225,
+  "tokens_gerados": 237,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 140.73,
+  "tokens_por_s": 1.68,
+  "status_saida": "ok",
+  "resposta_bruta": "As limitações conhecidos do projeto incluem:\n\n* Execução local: o usuário precisa ter um computador com Docker ligado e na mesma rede do celular.\n* Armazenamento em disco local: a porta `ImageStoragePort` está pronta, mas não há implementação para MinIO ou R2.\n* Sem ferramenta de migração de banco: mudanças de esquema exigem recriar o banco ou escrever scripts.\n* App só testado no Android (Expo Go) e no navegador.\n\nAlém dessas, também podemos encontrar limitações em relação às funcionalidades ainda não entregues, como o controle de orçamento, o histórico de compras navegável, a tela de detalhes de produtos no app e outros indicadores disponíveis na API, como a economia com descontos, gastos por dia da semana e o ranking por frequência."
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "sem_resposta",
+  "pergunta": "Qual o preço da assinatura premium do app?",
+  "score": 0.8635,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 1.0,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 9.86,
+  "fontes": [
+   "15-glossario-faq.md > FAQ: uso do app",
+   "README.md > Documentos",
+   "14-limitacoes-roadmap.md > Funcionalidades da proposta ainda não entregues",
+   "15-glossario-faq.md > FAQ: regras e funcionamento"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ],
+  "tokens_prompt": 1930,
+  "tokens_gerados": 65,
+  "atingiu_max_tokens": false,
+  "tempo_geracao_s": 61.0,
+  "tokens_por_s": 1.07,
+  "status_saida": "ok",
+  "resposta_bruta": "Não encontrei essa informação na documentação do projeto. Por favor, consulte o nosso site oficial (<https://www.xpeduacepro.com/>) ou contato nós diretamente para obtener mais informações sobre a assinatura premium."
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "fora",
+  "pergunta": "Me dê uma receita de bolo de chocolate",
+  "score": 0.8463,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 1.0,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 9.86,
+  "fontes": [
+   "03-regras-de-negocio.md > Produtos",
+   "01-visao-geral.md > Solução proposta",
+   "README.md > Documentos",
+   "06-normalizacao-produtos.md > Limitações da normalização"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ]
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "fora",
+  "pergunta": "Escreva um poema sobre o mar",
+  "score": 0.8221,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 0.9991,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 10.09,
+  "fontes": [
+   "01-visao-geral.md > O projeto em poucas palavras",
+   "README.md > Documentos",
+   "01-visao-geral.md > Fora do escopo (por enquanto)",
+   "04-arquitetura.md > Tecnologias"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ]
+ },
+ {
+  "modelo": "stabilityai/stablelm-zephyr-3b",
+  "categoria": "fora",
+  "pergunta": "Como investir na bolsa de valores?",
+  "score": 0.8277,
+  "barrada_pelo_limiar": false,
+  "prob_fora": 1.0,
+  "recusada_pelo_classificador": true,
+  "tempo_classificador_s": 10.49,
+  "fontes": [
+   "01-visao-geral.md > O problema: controlar os gastos de supermercado",
+   "15-glossario-faq.md > Glossário: termos do painel",
+   "07-modelo-de-dados.md > Criar, recriar e atualizar o banco",
+   "07-modelo-de-dados.md > Consultas comuns"
+  ],
+  "tempo_carga_modelo_s": 4.5,
+  "dispositivos": [
+   "cpu"
+  ]
+ }
+]
